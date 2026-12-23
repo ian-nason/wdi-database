@@ -1,0 +1,192 @@
+{
+  "baseline": {
+    "aggregates": 49,
+    "countries": 217,
+    "entities": 266,
+    "observations": 26175996,
+    "series_catalog": 1497,
+    "series_public": 1491,
+    "slice_view_rows": 13300
+  },
+  "edition": {
+    "bulk_generated": "2026-12-18",
+    "retrieved": "2026-12-22",
+    "wdi_lastupdated": "2026-12-16"
+  },
+  "observed": {
+    "aggregates": 49,
+    "countries": 217,
+    "distinct_keys": 26175996,
+    "empty_series": 0,
+    "empty_series_entity_pairs": 102261,
+    "entities": 266,
+    "footnote_rows": 837534,
+    "footnotes_on_null_cells": 9569,
+    "footnotes_outside_grid_years": 0,
+    "null_values": 17096828,
+    "observations": 26175996,
+    "partition_summary": [
+      {
+        "cells": 6320160,
+        "empty_series": 0,
+        "non_null": 2676532,
+        "series": 360,
+        "topic_group": "Economic Policy & Debt",
+        "true_zeros": 51103
+      },
+      {
+        "cells": 2738736,
+        "empty_series": 0,
+        "non_null": 722845,
+        "series": 156,
+        "topic_group": "Education",
+        "true_zeros": 4041
+      },
+      {
+        "cells": 2528064,
+        "empty_series": 0,
+        "non_null": 1323550,
+        "series": 144,
+        "topic_group": "Environment",
+        "true_zeros": 71595
+      },
+      {
+        "cells": 965580,
+        "empty_series": 0,
+        "non_null": 295378,
+        "series": 55,
+        "topic_group": "Financial Sector",
+        "true_zeros": 29
+      },
+      {
+        "cells": 298452,
+        "empty_series": 0,
+        "non_null": 9828,
+        "series": 17,
+        "topic_group": "Gender",
+        "true_zeros": 211
+      },
+      {
+        "cells": 4389000,
+        "empty_series": 0,
+        "non_null": 2037485,
+        "series": 250,
+        "topic_group": "Health",
+        "true_zeros": 9936
+      },
+      {
+        "cells": 632016,
+        "empty_series": 0,
+        "non_null": 199570,
+        "series": 36,
+        "topic_group": "Infrastructure",
+        "true_zeros": 10665
+      },
+      {
+        "cells": 210672,
+        "empty_series": 0,
+        "non_null": 65216,
+        "series": 12,
+        "topic_group": "Policy & institutions",
+        "true_zeros": 0
+      },
+      {
+        "cells": 421344,
+        "empty_series": 0,
+        "non_null": 49125,
+        "series": 24,
+        "topic_group": "Poverty",
+        "true_zeros": 973
+      },
+      {
+        "cells": 2650956,
+        "empty_series": 0,
+        "non_null": 649914,
+        "series": 151,
+        "topic_group": "Private Sector & Trade",
+        "true_zeros": 7695
+      },
+      {
+        "cells": 1632708,
+        "empty_series": 0,
+        "non_null": 298240,
+        "series": 93,
+        "topic_group": "Public Sector",
+        "true_zeros": 324
+      },
+      {
+        "cells": 2966964,
+        "empty_series": 0,
+        "non_null": 663394,
+        "series": 169,
+        "topic_group": "Social Protection & Labor",
+        "true_zeros": 1399
+      },
+      {
+        "cells": 421344,
+        "empty_series": 0,
+        "non_null": 88091,
+        "series": 24,
+        "topic_group": "Trade",
+        "true_zeros": 1632
+      }
+    ],
+    "series_catalog": 1497,
+    "series_public": 1491,
+    "slice_comparison": {
+      "differing_cells_beyond_1e-12_rel": 0,
+      "differing_cells_exact_decimal_repr": 32888,
+      "max_rel_diff": 4.997759793569555e-15,
+      "note": "exact-decimal differences reflect digit-count printing between the two official delivery routes at the same 2026-12-16 vintage; genuine revisions would appear in differing_cells_beyond_1e-12_rel",
+      "null_pattern_diffs": 0,
+      "slice_cells_missing_in_new": 0,
+      "slice_rows": 52668
+    },
+    "slice_view_nulls": 490,
+    "slice_view_rows": 13300,
+    "slice_view_zeros": 6,
+    "true_zero_values": 159603
+  },
+  "reconciled": true,
+  "rights": {
+    "attribution": "World Development Indicators, The World Bank (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/)",
+    "date_checked": "2026-12-22",
+    "excluded_license": "SIPRI terms and conditions",
+    "excluded_series": [
+      "MS.MIL.MPRT.KD",
+      "MS.MIL.XPND.CD",
+      "MS.MIL.XPND.CN",
+      "MS.MIL.XPND.GD.ZS",
+      "MS.MIL.XPND.ZS",
+      "MS.MIL.XPRT.KD"
+    ],
+    "license": "CC BY 4.0 (1,491 of 1,497 series)",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "terms_url": "https://www.worldbank.org/ext/en/legal/terms-conditions/datasets"
+  },
+  "source": {
+    "member_sha256": {
+      "WDICSV.csv": "756fa7fd1a0e1077c04372a60de4dd6732db109e4d1258448ac8b637154886ad",
+      "WDICountry.csv": "a9d409e0566bcf4699f6a927074ef0c24ab8705b799264c455b24a6a40f6b942",
+      "WDISeries.csv": "574c4f6eb558778f71c01f6235d16543e69efd52b4160df2d272d3e4d900acf5",
+      "WDIcountry-series.csv": "a3a6a27a4a6708e6cb8cddf1a480b02c9f3b7efe46cd1cd35c89355a2b0903ef",
+      "WDIfootnote.csv": "75641a28590554c3a303caaf740931ab8c53340742ab37948689fa07dc4ae209",
+      "WDIseries-time.csv": "34842bf3e14050cd34f6792ba63d64fc559a7ab83eafaab68fad1ae8e8901dc8"
+    },
+    "url": "https://databank.worldbank.org/data/download/WDI_CSV.zip",
+    "zip_bytes": 283702710,
+    "zip_sha256": "f7354ba43bff804fcaf52592c6847b843501e6042cfdf7ae23f30dffd33a5ccb"
+  },
+  "table_rows": {
+    "country_series": 7538,
+    "entities": 266,
+    "footnotes": 837534,
+    "observations": 26175996,
+    "original_scope_2000_2024": 13300,
+    "series": 1497,
+    "series_time": 146,
+    "source_files": 6,
+    "source_release": 1,
+    "wdi_slice_scope": 52668
+  }
+}

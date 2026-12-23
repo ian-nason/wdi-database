@@ -1,0 +1,45 @@
+{
+  "edition": "World Development Indicators (API source 2), edition 2026-12-16 (API source-2 'lastupdated', confirmed before and after the harvest); official bulk CSV release generated 2026-12-18, retrieved 2026-12-22",
+  "source_page": "https://datatopics.worldbank.org/world-development-indicators/",
+  "files": {
+    "WDI_CSV.zip": {
+      "url": "https://databank.worldbank.org/data/download/WDI_CSV.zip",
+      "final_url": "https://databankfiles.worldbank.org/public/ddpext_download/WDI_CSV.zip",
+      "sha256": "f7354ba43bff804fcaf52592c6847b843501e6042cfdf7ae23f30dffd33a5ccb",
+      "bytes": 283702710,
+      "last_modified": "Fri, 18 Dec 2026 12:20:43 GMT",
+      "etag": "0x8DF5D0156388719",
+      "retrieved": "2026-12-22",
+      "members": {
+        "WDICSV.csv": "756fa7fd1a0e1077c04372a60de4dd6732db109e4d1258448ac8b637154886ad",
+        "WDICountry.csv": "a9d409e0566bcf4699f6a927074ef0c24ab8705b799264c455b24a6a40f6b942",
+        "WDISeries.csv": "574c4f6eb558778f71c01f6235d16543e69efd52b4160df2d272d3e4d900acf5",
+        "WDIcountry-series.csv": "a3a6a27a4a6708e6cb8cddf1a480b02c9f3b7efe46cd1cd35c89355a2b0903ef",
+        "WDIfootnote.csv": "75641a28590554c3a303caaf740931ab8c53340742ab37948689fa07dc4ae209",
+        "WDIseries-time.csv": "34842bf3e14050cd34f6792ba63d64fc559a7ab83eafaab68fad1ae8e8901dc8"
+      }
+    }
+  },
+  "edition_checks": {
+    "api_source2_lastupdated": "2026-12-16",
+    "api_source2_indicator_total": 1498,
+    "bulk_series_catalog": 1497,
+    "catalog_delta": "SH.DTH.OCVD.ZS is listed in the API source-2 catalog but returns no data (total=0) and is absent from the bulk release",
+    "control_query": {
+      "url": "https://api.worldbank.org/v2/country/all/indicator/NY.GDP.PCAP.CD;NY.GDP.MKTP.KD.ZG?source=2&date=2024&format=json&per_page=1000&footnote=y",
+      "total_rows": 532,
+      "lastupdated": "2026-12-16"
+    }
+  },
+  "scope_note": "Full WDI series catalog (1,497 series), all 266 entities, dense published grid 1960-2025. Public subset shipped: the 1,491 CC BY-4.0 series (observations/footnotes/country-series notes); the 6 'SIPRI terms and conditions' series (MS.MIL.MPRT.KD, MS.MIL.XPND.CD, MS.MIL.XPND.CN, MS.MIL.XPND.GD.ZS, MS.MIL.XPND.ZS, MS.MIL.XPRT.KD) carry catalog metadata only, flagged series.in_public_subset=false.",
+  "rights_evidence": {
+    "license": "CC BY 4.0 for series labeled CC BY-4.0 in the WDI series catalog (1,491 of 1,497)",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "terms_url": "https://www.worldbank.org/ext/en/legal/terms-conditions/datasets",
+    "terms_basis": "'Unless specifically labeled otherwise, these Datasets are provided to you under a Creative Commons Attribution 4.0 International License (CC BY 4.0)' - the per-series License Type column is the 'labeled otherwise' mechanism",
+    "exceptions": "6 series labeled 'SIPRI terms and conditions' are excluded from redistribution; their World Bank catalog rows (definitions, license label) are retained with the direct retrieval path in series.exclusion_reason",
+    "required_attribution": "World Development Indicators, The World Bank. License: CC BY 4.0.",
+    "date_checked": "2026-12-22"
+  },
+  "download_protocol": "HEAD (size/type/mtime/etag) -> plain curl streamed download -> SHA-256 -> member inventory + per-member SHA-256, 2026-12-22, under the run's single heavy-job slot. The World Bank regenerates this file each release; the pinned hashes freeze this build's edition."
+}

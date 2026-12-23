@@ -1,0 +1,52 @@
+repo: Nason/wdi-database
+file: wdi.duckdb
+pretty_name: World Development Indicators (full release, edition 2026-12-16)
+license: cc-by-4.0
+tags: [world-bank, wdi, development, economics, demographics, environment, health, education, countries, time-series, public-data, duckdb]
+size_category: 10M<n<100M
+alias: wdi
+intro: |
+  The World Bank's World Development Indicators (WDI, API source 2), edition
+  2026-12-16, built from the official bulk CSV release: the full series
+  catalog (1,497 series with definitions, units, topics, sources, aggregation
+  methods and per-series License Type), all 266 reporting entities (217
+  countries/economies + 49 aggregates, flagged via entities.is_aggregate,
+  with complete World Bank country metadata), cell-level footnotes,
+  country-series notes and series-time notes. The observations table is the
+  dense published grid for the 1,491 CC BY-4.0 series x 266 entities x
+  1960-2025 (26,175,996 cells): NULL = not reported in the source, 0.0 = true
+  reported zero; nothing imputed or dropped, and no series-entity pair is
+  absent within that subset. The 6 series the World Bank labels "SIPRI terms
+  and conditions" (MS.MIL.* military expenditure / arms transfers) are NOT
+  redistributed here: their catalog rows remain, flagged
+  series.in_public_subset = false with the retrieval path in
+  exclusion_reason. Views original_scope_2000_2024 and wdi_slice_scope
+  reproduce the wdi-slice artifact's scopes, column-compatible, at this same
+  2026-12-16 edition. country_code is the World Bank 3-letter code (not
+  guaranteed ISO 3166-1 alpha-3: Kosovo XKX, Channel Islands CHI, aggregates
+  like WLD).
+quick_start_sql: |
+  SELECT e.short_name, o.year, o.value AS renewables_share
+  FROM wdi.observations o
+  JOIN wdi.entities e USING (country_code)
+  JOIN wdi.series s USING (series_code)
+  WHERE s.series_code = 'EG.FEC.RNEW.ZS' AND NOT e.is_aggregate
+    AND o.year = 2022 AND o.value IS NOT NULL
+  ORDER BY renewables_share DESC LIMIT 10;
+footer: |
+  Source: World Bank official WDI bulk CSV release
+  (https://databank.worldbank.org/data/download/WDI_CSV.zip), WDI edition
+  2026-12-16 (API source-2 lastupdated), bulk file generated 2026-12-18,
+  retrieved 2026-12-22. Zip SHA-256:
+  f7354ba43bff804fcaf52592c6847b843501e6042cfdf7ae23f30dffd33a5ccb
+  (283,702,710 bytes); per-member SHA-256 in the source_files table.
+  License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/) per the
+  World Bank dataset terms
+  (https://www.worldbank.org/ext/en/legal/terms-conditions/datasets, checked
+  2026-12-22), which apply "unless specifically labeled otherwise": the 6
+  series labeled "SIPRI terms and conditions" are excluded from this
+  redistribution (catalog metadata retained; see series.exclusion_reason for
+  the direct World Bank retrieval path). Required attribution: World
+  Development Indicators, The World Bank. This redistribution is not endorsed
+  by The World Bank. Build pipeline and documentation:
+  https://github.com/ian-nason/wdi-database
