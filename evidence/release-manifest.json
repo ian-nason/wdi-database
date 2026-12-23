@@ -1,0 +1,140 @@
+{
+  "attach_file": "wdi.duckdb",
+  "build": {
+    "built_at": "2026-12-23T03:52:56Z",
+    "command": "build_database.py --zip /home/inason/datapond-scratch/run-20261222-fable/wdi/sources/WDI_CSV.zip --out /home/inason/datapond-scratch/run-20261222-fable/wdi/data/wdi.duckdb --csv-dir /home/inason/datapond-scratch/run-20261222-fable/wdi/sources/extracted --slice-db /home/inason/datapond-scratch/run-20261222-fable/wdi/wdi-slice-pinned.duckdb --validation-out evidence/validation.json",
+    "environment": "python 3.12.3, duckdb 1.5.1, Linux x86_64",
+    "git_commit": "fdcec084beeda6be2f1886c82aeae099e0714be6"
+  },
+  "coverage": {
+    "data_date_range": "1960-2025"
+  },
+  "dataset_id": "wdi",
+  "dictionary_file": "DICTIONARY.md",
+  "files": [
+    {
+      "bytes": 182726656,
+      "name": "wdi.duckdb",
+      "role": "database",
+      "sha256": "b0f2345f5d5e3dfecfd5a0074fec7012dbf06147bb0ce46ae787abb5e87b5007"
+    },
+    {
+      "bytes": 10211,
+      "name": "DICTIONARY.md",
+      "role": "dictionary",
+      "sha256": "c1577225c21045c46f83379353f4f01e66512052d1a6a8430cd1ce52d252b47a"
+    }
+  ],
+  "hf_repo": "Nason/wdi-database",
+  "manifest_version": 2,
+  "publication": {
+    "command": "/home/inason/datapond-maintenance/datapond-build/src/datapond_build/publish.py --db /home/inason/datapond-scratch/run-20261222-fable/wdi/data/wdi.duckdb --card card.yaml --changelog CHANGELOG.md --dictionary DICTIONARY.md --dataset-id wdi --source-manifest evidence/source-manifest.json --build-receipt evidence/build-receipt.json --data-date-range 1960-2025 --manifest-out evidence/release-manifest.json --rscript /home/inason/miniconda3/envs/datapond-r/bin/Rscript",
+    "environment": "python 3.12.3, duckdb 1.5.1, Linux x86_64",
+    "git_commit": "fdcec084beeda6be2f1886c82aeae099e0714be6",
+    "published_at": "2026-12-23T04:20:46Z"
+  },
+  "reader_checks": {
+    "python": {
+      "base_tables": 8,
+      "duckdb": "1.5.1",
+      "first_table": "country_series",
+      "first_table_rows": 7538
+    },
+    "r": {
+      "base_tables": 8,
+      "duckdb": "1.5.5",
+      "first_table": "country_series",
+      "first_table_rows": 7538,
+      "rscript": "/home/inason/miniconda3/envs/datapond-r/bin/Rscript"
+    }
+  },
+  "rights": {
+    "license": "cc-by-4.0",
+    "license_link": null,
+    "license_name": null
+  },
+  "schema": {
+    "table_rows": {
+      "country_series": 7538,
+      "entities": 266,
+      "footnotes": 837534,
+      "observations": 26175996,
+      "series": 1497,
+      "series_time": 146,
+      "source_files": 6,
+      "source_release": 1
+    },
+    "tables": 8,
+    "technical_tables_excluded": [
+      "_columns",
+      "_metadata"
+    ],
+    "total_rows": 27022984,
+    "views": [
+      "original_scope_2000_2024",
+      "wdi_slice_scope"
+    ]
+  },
+  "sources": {
+    "download_protocol": "HEAD (size/type/mtime/etag) -> plain curl streamed download -> SHA-256 -> member inventory + per-member SHA-256, 2026-12-22, under the run's single heavy-job slot. The World Bank regenerates this file each release; the pinned hashes freeze this build's edition.",
+    "edition": "World Development Indicators (API source 2), edition 2026-12-16 (API source-2 'lastupdated', confirmed before and after the harvest); official bulk CSV release generated 2026-12-18, retrieved 2026-12-22",
+    "edition_checks": {
+      "api_source2_indicator_total": 1498,
+      "api_source2_lastupdated": "2026-12-16",
+      "bulk_series_catalog": 1497,
+      "catalog_delta": "SH.DTH.OCVD.ZS is listed in the API source-2 catalog but returns no data (total=0) and is absent from the bulk release",
+      "control_query": {
+        "lastupdated": "2026-12-16",
+        "total_rows": 532,
+        "url": "https://api.worldbank.org/v2/country/all/indicator/NY.GDP.PCAP.CD;NY.GDP.MKTP.KD.ZG?source=2&date=2024&format=json&per_page=1000&footnote=y"
+      }
+    },
+    "files": {
+      "WDI_CSV.zip": {
+        "bytes": 283702710,
+        "etag": "0x8DF5D0156388719",
+        "final_url": "https://databankfiles.worldbank.org/public/ddpext_download/WDI_CSV.zip",
+        "last_modified": "Fri, 18 Dec 2026 12:20:43 GMT",
+        "members": {
+          "WDICSV.csv": "756fa7fd1a0e1077c04372a60de4dd6732db109e4d1258448ac8b637154886ad",
+          "WDICountry.csv": "a9d409e0566bcf4699f6a927074ef0c24ab8705b799264c455b24a6a40f6b942",
+          "WDISeries.csv": "574c4f6eb558778f71c01f6235d16543e69efd52b4160df2d272d3e4d900acf5",
+          "WDIcountry-series.csv": "a3a6a27a4a6708e6cb8cddf1a480b02c9f3b7efe46cd1cd35c89355a2b0903ef",
+          "WDIfootnote.csv": "75641a28590554c3a303caaf740931ab8c53340742ab37948689fa07dc4ae209",
+          "WDIseries-time.csv": "34842bf3e14050cd34f6792ba63d64fc559a7ab83eafaab68fad1ae8e8901dc8"
+        },
+        "retrieved": "2026-12-22",
+        "sha256": "f7354ba43bff804fcaf52592c6847b843501e6042cfdf7ae23f30dffd33a5ccb",
+        "url": "https://databank.worldbank.org/data/download/WDI_CSV.zip"
+      }
+    },
+    "rights_evidence": {
+      "date_checked": "2026-12-22",
+      "exceptions": "6 series labeled 'SIPRI terms and conditions' are excluded from redistribution; their World Bank catalog rows (definitions, license label) are retained with the direct retrieval path in series.exclusion_reason",
+      "license": "CC BY 4.0 for series labeled CC BY-4.0 in the WDI series catalog (1,491 of 1,497)",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "required_attribution": "World Development Indicators, The World Bank. License: CC BY 4.0.",
+      "terms_basis": "'Unless specifically labeled otherwise, these Datasets are provided to you under a Creative Commons Attribution 4.0 International License (CC BY 4.0)' - the per-series License Type column is the 'labeled otherwise' mechanism",
+      "terms_url": "https://www.worldbank.org/ext/en/legal/terms-conditions/datasets"
+    },
+    "scope_note": "Full WDI series catalog (1,497 series), all 266 entities, dense published grid 1960-2025. Public subset shipped: the 1,491 CC BY-4.0 series (observations/footnotes/country-series notes); the 6 'SIPRI terms and conditions' series (MS.MIL.MPRT.KD, MS.MIL.XPND.CD, MS.MIL.XPND.CN, MS.MIL.XPND.GD.ZS, MS.MIL.XPND.ZS, MS.MIL.XPRT.KD) carry catalog metadata only, flagged series.in_public_subset=false.",
+    "source_page": "https://datatopics.worldbank.org/world-development-indicators/"
+  },
+  "verified": {
+    "data_revision": "aa43ba059f5c181a619d3c28a869831b9bd9a2d1",
+    "methods": {
+      "DICTIONARY.md": "git-blob-sha1",
+      "README.md": "git-blob-sha1",
+      "release-manifest.json": "git-blob-sha1",
+      "wdi.duckdb": "lfs-sha256"
+    },
+    "revision": "a9da106279e0f657e8ee21a983edfc5b2b36d7e6",
+    "urls": {
+      "DICTIONARY.md": "https://huggingface.co/datasets/Nason/wdi-database/resolve/a9da106279e0f657e8ee21a983edfc5b2b36d7e6/DICTIONARY.md",
+      "README.md": "https://huggingface.co/datasets/Nason/wdi-database/resolve/a9da106279e0f657e8ee21a983edfc5b2b36d7e6/README.md",
+      "release-manifest.json": "https://huggingface.co/datasets/Nason/wdi-database/resolve/a9da106279e0f657e8ee21a983edfc5b2b36d7e6/release-manifest.json",
+      "wdi.duckdb": "https://huggingface.co/datasets/Nason/wdi-database/resolve/a9da106279e0f657e8ee21a983edfc5b2b36d7e6/wdi.duckdb"
+    },
+    "verified_at": "2026-12-23T04:22:03Z"
+  }
+}

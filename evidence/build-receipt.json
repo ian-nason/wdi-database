@@ -1,6 +1,6 @@
 {
-  "built_at": "2026-12-23T03:20:27Z",
+  "built_at": "2026-12-23T03:52:56Z",
   "command": "build_database.py --zip /home/inason/datapond-scratch/run-20261222-fable/wdi/sources/WDI_CSV.zip --out /home/inason/datapond-scratch/run-20261222-fable/wdi/data/wdi.duckdb --csv-dir /home/inason/datapond-scratch/run-20261222-fable/wdi/sources/extracted --slice-db /home/inason/datapond-scratch/run-20261222-fable/wdi/wdi-slice-pinned.duckdb --validation-out evidence/validation.json",
   "environment": "python 3.12.3, duckdb 1.5.1, Linux x86_64",
-  "git_commit": null
+  "git_commit": "fdcec084beeda6be2f1886c82aeae099e0714be6"
 }

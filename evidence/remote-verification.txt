@@ -1,0 +1,17 @@
+# Remote verification — Nason/wdi-database
+Pinned release revision: a9da106279e0f657e8ee21a983edfc5b2b36d7e6 (data commit aa43ba059f5c181a619d3c28a869831b9bd9a2d1)
+
+## Anonymous HTTP range request at the pinned revision (2026-12-23T04:23:03Z)
+HTTP/2 302 
+content-length: 1008
+access-control-expose-headers: X-Repo-Commit,X-HF-Warning,X-Request-Id,X-Error-Code,X-Error-Message,X-Total-Count,ETag,Link,Accept-Ranges,Content-Range,X-Linked-Size,X-Linked-ETag,X-Xet-Hash,RateLimit,RateLimit-Policy
+x-repo-commit: a9da106279e0f657e8ee21a983edfc5b2b36d7e6
+x-linked-size: 182726656
+x-linked-etag: "b0f2345f5d5e3dfecfd5a0074fec7012dbf06147bb0ce46ae787abb5e87b5007"
+
+## Anonymous remote ATTACH queries at the pinned revision
+tables+views: [('_columns', 89), ('_metadata', 8), ('country_series', 7538), ('entities', 266), ('footnotes', 837534), ('observations', 26175996), ('original_scope_2000_2024', 13300), ('series', 1497), ('series_time', 146), ('source_files', 6), ('source_release', 1), ('wdi_slice_scope', 52668)]
+slice control: (13300, 490, 6)
+AFE GDP pc 2024: 1664.1988689067518
+rows for the 6 excluded SIPRI series (must be 0): 0
+shipped CC BY MS.MIL series (armed forces personnel): [('MS.MIL.TOTL.P1',), ('MS.MIL.TOTL.TF.ZS',)]
